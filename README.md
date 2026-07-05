@@ -5,9 +5,9 @@
 
 **Disciplina:** Estrutura de Dados
 
-**Aluno:** Magno Walério Alves Ferreira
+**Aluno:** Magno W. A. Ferreira
 
-**RU:** 4758995
+**RU:** xxxxxxx
 
 ---
 

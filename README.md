@@ -90,6 +90,20 @@ Os algoritmos foram implementados utilizando conceitos de Lista Encadeada Simple
 
 ---
 
+## Como executar
+
+### Questão 1
+
+cd questao1
+python main.py
+
+Questão 2
+
+cd questao2
+python main.py
+
+---
+
 Autor: 
 
 **Magno Walério Alves Ferreira**
